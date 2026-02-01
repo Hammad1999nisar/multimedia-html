@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hammad Nisar — Multimedia Demo</title>
+  <style>
+    :root{
+      --accent:#6d28d9;
+      --accent-dark:#5b21b6;
+      --bg:#ffffff;
+      --muted:#f5f7fb;
+      --text:#1f2937;
+      --border:#e5e7eb;
+    }
+    *{box-sizing:border-box}
+    body{background:var(--muted);color:var(--text);font-family:Segoe UI,Roboto,Inter,Arial,sans-serif;margin:0}
+    header{background:var(--accent);color:#fff;padding:22px}
+    header h1{margin:0;font-size:1.35rem;letter-spacing:.2px}
+    .wrap{max-width:960px;margin:26px auto;padding:0 22px}
+    .panel{background:#fff;border:1px solid var(--border);border-radius:16px;padding:22px}
+    .panel h2{margin:0 0 12px}
+    video{display:block;width:100%;height:auto;border-radius:12px;background:#000;outline:none}
+    .meta{display:flex;gap:12px;align-items:center;margin-top:12px}
+    .badge{background:var(--accent);color:#fff;border-radius:999px;padding:6px 10px;font-size:.85rem}
+    .link{color:var(--accent-dark);text-decoration:none}
+    .link:hover{color:#3117a7}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hammad Nisar — Multimedia</h1>
+  </header>
+
+  <main class="wrap">
+    <section class="panel">
+      <h2>Video Showcase</h2>
+      <!-- Put video.mp4 next to this HTML file -->
+      <video controls preload="metadata">
+        <source src="hammad.mp4" type="video/mp4" />
+        Your browser does not support HTML5 video.
+      </video>
+
+      <div class="meta">
+        <span class="badge">MP4</span>
+        <a class="link" href="#" onclick="alert('Sample link action'); return false;">Learn more</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
